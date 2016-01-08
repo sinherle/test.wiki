@@ -25,17 +25,12 @@ Following are the build dependencies for Distribution.
 *	To install Gccgo, please refer to the [gccgo](https://github.com/linux-on-ibm-z/docs/wiki/Building-gccgo) recipe.
 
 ##### Step 2 : Get the source (checkout v2.2.1 release)
-*	Create a working directory with write permission to use as a Docker Distribution installation workspace (Referred to as `/<source_root>/` from this point on) :
-
-			mkdir /<source_root>/
-			cd /<source_root>/
-			
 *	Create a distribution directory and clone the source code there.
 			
-			mkdir -p src/github.com/docker
+			mkdir -p /<source_root>/src/github.com/docker
 			cd /<source_root>/src/github.com/docker
 			git clone https://github.com/docker/distribution.git
-			cd distribution
+			cd /<source_root>/src/github.com/docker/distribution
 			git checkout v2.2.1
             
 ##### Step 3 : Set environment variable
@@ -70,11 +65,11 @@ Following are the build dependencies for Distribution.
 ##### Step 7 : Start the registry 
 *	Copy the config-dev.yml file to config.yml
 
-			cp cmd/registry/config-dev.yml cmd/registry/config.yml
+			cp $DISTRIBUTION_DIR/cmd/registry/config-dev.yml cmd/registry/config.yml
 			
 *	Use the below command to start docker registry.
 
-			/<source_root>/bin/registry cmd/registry/config.yml
+			/<source_root>/bin/registry $DISTRIBUTION_DIR/cmd/registry/config.yml
 
 **Note:**
 
