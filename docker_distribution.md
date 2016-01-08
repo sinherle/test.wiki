@@ -48,7 +48,7 @@ Following are the build dependencies for Distribution.
 
 			GO_LDFLAGS=-ldflags "-X `go list ./version`.Version $(VERSION)"
 
-*	Change it to
+	Change it to
 
 			#GO_LDFLAGS=-ldflags "-X `go list ./version`.Version $(VERSION)"
         
