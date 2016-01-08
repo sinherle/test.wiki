@@ -101,7 +101,7 @@ Following are the build dependencies for Apache Tomcat:
 ### Step 4: Deploy an application on Apache Tomcat
 * To deploy an application on Apache Tomcat following are the two ways:-
 
-1. Go to Apache Tomcat Administration UI (http://localhost) . Click on Manager App and login using Tomcat credentials, you will be redirected to Tomcat Web Application Manager (http://localhost/manager/html)  page. Here you can deploy your application.
+1. Go to Apache Tomcat Administration UI : (http://localhost) .Click on Manager App and login using Tomcat credentials, you will be redirected to Tomcat Web Application Manager (http://localhost/manager/html)  page. Here you can deploy your application.
 
 	Notes:-
 	For setting up the Apache Tomcat Administration UI, following changes have to be added in tomcat-users.xml ($CATALINA_HOME/conf/tomcat-users.xml) file.
@@ -111,6 +111,7 @@ Following are the build dependencies for Apache Tomcat:
 	
 	Restart Apache Tomcat server after making the above changes.
 	To restart stop the server and start again.
+			
 			cd $CATALINA_HOME/bin
 			sh catalina.sh stop
 			sh catalina.sh start
