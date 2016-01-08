@@ -25,7 +25,7 @@ Following are the build dependencies for Distribution.
 *	To install Gccgo, please refer to the [gccgo](https://github.com/linux-on-ibm-z/docs/wiki/Building-gccgo) recipe.
 
 ##### Step 2 : Get the source (checkout v2.2.1 release)
-*	Create a working directory with write permission to use as a Docker Distribution installation workspace Referred to as  /<source_root>/  from this point on) : 
+*	Create a working directory with write permission to use as a Docker Distribution installation workspace (Referred to as `/<source_root>/` from this point on) :
 
 			mkdir /<source_root>/
 			cd /<source_root>/
