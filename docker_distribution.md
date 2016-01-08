@@ -65,7 +65,7 @@ Following are the build dependencies for Distribution.
 ##### Step 7 : Start the registry 
 *	Copy the config-dev.yml file to config.yml
 
-			cp $DISTRIBUTION_DIR/cmd/registry/config-dev.yml cmd/registry/config.yml
+			cp $DISTRIBUTION_DIR/cmd/registry/config-dev.yml $DISTRIBUTION_DIR/cmd/registry/config.yml
 			
 *	Use the below command to start docker registry.
 
