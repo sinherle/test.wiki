@@ -16,11 +16,11 @@ Following are the build dependencies for Distribution.
 **Dependencies Installation Notes:**   
 *	Git can be installed on SLES12 using the below command.
      
-            sudo zypper install git-core
+            sudo zypper install -y git-core
 
 *	Git can be installed on RHEL7 using the below command.
 
-            sudo yum install git
+            sudo yum install -y git
             
 *	To install Gccgo, please refer to the [gccgo](https://github.com/linux-on-ibm-z/docs/wiki/Building-gccgo) recipe.
 
