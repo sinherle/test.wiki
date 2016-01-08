@@ -7,7 +7,7 @@ i) _When following the steps below please use a standard permission user unless 
 
 ii) _A directory `/<source_root>/` will be referred to in these instructions, this is a temporary writeable directory anywhere you'd like to place it._
 
-##### Step 1: Install the Dependencies
+#### Step 1: Install the Dependencies
 Following are the build dependencies for Apache Tomcat:
 
 * wget
@@ -41,7 +41,7 @@ Following are the build dependencies for Apache Tomcat:
 			wget http://archive.apache.org/dist/ant/binaries/apache-ant-1.9.6-bin.tar.gz 
 			tar -zxvf apache-ant-1.9.6-bin.tar.gz
 
-##### Step 2: Set Environment Variables
+#### Step 2: Set Environment Variables
 * Set JAVA_HOME and PATH
 
 	* RHEL6.6:
@@ -68,7 +68,7 @@ Following are the build dependencies for Apache Tomcat:
 				export ANT_HOME=/<source_root>/apache-ant-1.9.6
 				export PATH=$PATH:$ANT_HOME/bin
         
-##### Step 3: Build and install Apache Tomcat
+#### Step 3: Build and install Apache Tomcat
 * Get the source
     
 			cd /<source_root>/
@@ -98,7 +98,7 @@ Following are the build dependencies for Apache Tomcat:
 			cd $CATALINA_HOME/bin
 			sh catalina.sh start
 
-##### Step 4: Deploy an application on Apache Tomcat
+#### Step 4: Deploy an application on Apache Tomcat
 * To deploy an application on Apache Tomcat following are the two ways:-
 
 1. Go to Apache Tomcat Administration UI (http://localhost) .Click on Manager App and login using Tomcat credentials, you will be redirected to Tomcat Web Application Manager (http://localhost/manager/html)  page. Here you can deploy your application.
@@ -121,7 +121,7 @@ Following are the build dependencies for Apache Tomcat:
 2. Copy the war file in webapps($CATALINA_HOME/webapps) folder and restart the Apache Tomcat Server.			
 			
 	
-##### References:
+#### References:
 http://tomcat.apache.org/
 http://tomcat.apache.org/download-80.cgi
 https://github.com/apache/tomcat/blob/trunk/BUILDING.txt
