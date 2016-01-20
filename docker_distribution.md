@@ -1,4 +1,4 @@
-# Building Docker Distribution 2.2.1
+# Building Docker Distribution
 
 Docker Distribution 2.2.1 can be built and tested on Linux on z Systems (RHEL 7.1 and SLES 12) by following these instructions.
 
