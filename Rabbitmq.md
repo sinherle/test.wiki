@@ -10,7 +10,11 @@ ii) _A directory `/<source_root>/` will be referred to in these instructions, th
 ##### Step 1: Install the Dependencies
 Required build/runtime dependencies:
 
-* Erlang > R13, See this article for complete build/install instructions: [Building Erlang on RHEL7](https://github.com/linux-on-ibm-z/docs/wiki/Building-Erlang-on-RHEL7)
+* RHEL7.1/RHEL6.6
+* Erlang > R13, See this article for complete build/install instructions: [Building Erlang on RHEL7/RHEL6](https://github.com/linux-on-ibm-z/docs/wiki/Building-Erlang-on-RHEL7)
+
+* SLES12/SLES11
+* Erlang > R13, See this article for complete build/install instructions: [Building Erlang on SLES12/SLES11] (https://github.com/linux-on-ibm-z/docs/wiki/Building-Erlang-on-SLES12)
 
 **Dependency Installation Notes:**   
 * RHEL7.1/RHEL6.6
