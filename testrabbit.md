@@ -54,7 +54,7 @@ Required build/runtime dependencies:
 			sudo make install
 			sudo cp /usr/local/bin/sed /usr/bin/sed
 			
-	**Note:-** Check the installed version of git. If the git version is below 1.8, use the following steps to build and install higher version of git from source:-
+	           Check the installed version of git. If the git version is below 1.8, use the following steps to build and install higher version of git from source:-
 	
 			cd /<source_root>/
 			sudo yum install -y curl-devel expat-devel gettext-devel   openssl-devel perl-devel zlib-devel
